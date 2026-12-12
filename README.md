@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Hi, I'm Sourabh Kumar Saw 👋
 
 ### Cybersecurity Analyst | SOC Analyst | SIEM | VAPT
