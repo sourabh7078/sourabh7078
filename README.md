@@ -1,79 +1,161 @@
-# Hi, I'm Sourabh Kumar Saw 👋
+# Sourabh Kumar Saw
 
-### Cybersecurity Analyst | SOC Analyst | SIEM | VAPT
+### SOC Analyst | Security Engineer | SIEM | Detection Engineering
 
-Welcome to my GitHub profile!
+**System Engineer · Kolkata, India · Open to Cybersecurity Opportunities**
 
-I'm an IT and Cybersecurity professional focused on Security Operations, SIEM monitoring, Vulnerability Assessment, Threat Detection, and Incident Response.
+[LinkedIn](https://www.linkedin.com/in/sourabh7070/) | [GitHub](https://github.com/sourabh7078) | [NetSecureX](https://github.com/sourabh7078/netsecurex)
 
-I enjoy building practical cybersecurity labs and documenting hands-on security projects.
+## About Me
 
----
+I am an IT infrastructure and cybersecurity professional with 3 years of IT experience, currently working as a System Engineer at Precision Techserve Pvt. Ltd., supporting ITC Limited.
 
-## 🔐 Technical Skills
+My experience includes Windows administration, endpoint security, Active Directory, patch management, network troubleshooting, and enterprise IT support.
 
-| Category | Skills |
+I build security monitoring labs and Python-based security applications to develop practical skills in threat detection, incident investigation, vulnerability management, and security automation.
+
+I hold EC-Council CPENT and LPT Master certifications and am actively pursuing opportunities as a **SOC Analyst or Security Engineer**.
+
+## Technical Expertise
+
+| Domain | Skills & Technologies |
 |---|---|
-| SIEM | Splunk Enterprise, Wazuh |
-| Security Monitoring | Log Analysis, Event Correlation, Alert Investigation |
-| Endpoint Security | Sysmon, Windows Event Logs, EDR/XDR Fundamentals |
+| SIEM & SOC | Splunk Enterprise, Wazuh, SPL, Alert Investigation |
+| Detection Engineering | Event Correlation, Custom Rules, Threshold Tuning, Threat Hunting |
+| Endpoint Security | Sysmon, Windows Event Logs, PowerShell Logging, Endpoint Monitoring |
+| Security Engineering | Python, Flask, REST APIs, RBAC, MFA, Security Automation |
+| Vulnerability Management | CVSS, CVE, NVD, Risk Assessment, Remediation Reporting |
+| Identity & Access Management | Active Directory, Group Policy, User Access Management |
+| Network Security | TCP/IP, DNS, DHCP, Wireshark, Nmap |
 | Operating Systems | Windows 11, Windows Server, Ubuntu, Kali Linux |
-| Administration | Active Directory, Group Policy, User Management |
-| Security Testing | VAPT, Vulnerability Scanning, Nmap |
-| Network Security | Wireshark, Network Scanning |
-| Frameworks | MITRE ATT&CK, Cyber Kill Chain |
+| Security Frameworks | MITRE ATT&CK, Cyber Kill Chain |
+| Development & Infrastructure | Git, GitHub, Docker, SQLite, VMware |
 
-## 🚀 Featured Cybersecurity Projects
+## Featured Cybersecurity Projects
 
-### 1. Splunk SOC Analyst Home Lab
+### 01. [Splunk SOC Analyst Home Lab](https://github.com/sourabh7078/Splunk-SOC-Analyst-Lab)
 
-A hands-on 30-day SOC Analyst home lab covering SIEM administration, Windows and Linux log onboarding, endpoint monitoring, security event analysis, and threat detection.
+**SIEM Administration · Detection Engineering · Incident Investigation**
 
-**Technologies:** Splunk Enterprise, Windows 11, Windows Server, Ubuntu, Kali Linux, Sysmon.
+A 30-day practical SOC project built around Splunk Enterprise to develop security monitoring and investigation skills across Windows and Linux environments.
 
-🔗 [View Splunk SOC Analyst Lab](https://github.com/sourabh7078/Splunk-SOC-Analyst-Lab)
+**Project achievements**
 
-### 2. Wazuh SOC Analyst Home Lab
+- Documented 19 practical lab days and published 38 SPL files.
+- Integrated Windows 11, Windows Server, Ubuntu, and Kali Linux log sources.
+- Configured Universal Forwarders and centralized log collection.
+- Developed SPL searches for brute-force attempts, password spraying, and distributed authentication failures.
+- Established a seven-day authentication baseline for initial detection thresholds.
+- Successfully validated four synthetic authentication detection scenarios.
+- Investigated encoded PowerShell execution and parent-child process relationships.
+- Documented investigation timelines, findings, and MITRE ATT&CK mappings.
 
-A practical security monitoring lab focused on endpoint monitoring, security event collection, alert analysis, and SIEM operations.
+#### Featured Investigation — Suspicious PowerShell Execution
 
-**Technologies:** Wazuh, Windows, Linux, Security Monitoring.
+Correlated three PowerShell processes across three independent Windows event sources.
 
-🔗 [View Wazuh SOC Analyst Lab](https://github.com/sourabh7078/Wazuh-SOC-Analyst)
+| Event Source | Event ID | Investigation Purpose |
+|---|---|---|
+| Sysmon | 1 | Process creation and parent-child relationships |
+| Windows Security | 4688 | Process execution auditing |
+| PowerShell Operational | 4104 | Script block analysis |
 
-### 3. Vulnerability Scanning
+Normalized process IDs, compared timestamps, and examined decoded script content to establish the execution timeline.
 
-Hands-on vulnerability scanning and security assessment project.
+**Investigation outcome:** Confirmed authorized benign test activity and documented the evidence supporting case closure.
 
-🔗 [View Project](https://github.com/sourabh7078/VULNERABILITY-SCANNING)
-
----
-
-## 🎓 Certifications & Training
-
-- EC-Council Licensed Penetration Tester (LPT)
-- EC-Council Certified Penetration Testing Professional (CPENT)
-- Cyber Security Associate – Codevirus Security
-- Advanced Certification Program in Cyber Security and Ethical Hacking – Intellipaat
-
-## 📚 Currently Learning
-
-- SOC Operations and Incident Response
-- Windows Event Log Analysis
-- Sysmon Configuration and Monitoring
-- SIEM Detection Engineering
-- Threat Hunting and MITRE ATT&CK
-- Vulnerability Assessment and Penetration Testing
-
-## 🛠️ Tools & Technologies
-
-`Splunk` `Wazuh` `Sysmon` `Nmap` `Wireshark` `Burp Suite` `Metasploit` `Windows` `Linux` `Active Directory`
-
-## 🤝 Connect With Me
-
-- **LinkedIn:** https://www.linkedin.com/in/sourabh7070/
-- **GitHub:** https://github.com/sourabh7078
+[Investigation Report](https://github.com/sourabh7078/Splunk-SOC-Analyst-Lab/blob/main/Day-19/Notes/Investigation-Report.md) · [SPL Correlation Query](https://github.com/sourabh7078/Splunk-SOC-Analyst-Lab/blob/main/Day-19/SPL/Final-Correlation-Summary.spl) · [Authentication Detection Results](https://github.com/sourabh7078/Splunk-SOC-Analyst-Lab/blob/main/Day-18/Notes/Day18-Result-Note.md)
 
 ---
 
-⭐ Always learning, building practical labs, and improving my cybersecurity skills.
+### 02. [NetSecureX — Network Vulnerability Scanner & Security Dashboard](https://github.com/sourabh7078/netsecurex)
+
+**Security Engineering · Python Development · Vulnerability Management**
+
+Developed a Python and Flask-based security assessment platform for authorized network environments, combining vulnerability identification, risk prioritization, access control, and automated reporting.
+
+**Key engineering features**
+
+- **Risk Scoring** — Implemented CVSS-weighted host risk scoring with exposure-based weighting.
+- **Role-Based Access Control** — Implemented separate permissions for administrators, analysts, and viewers.
+- **Authentication Security** — Added two-factor authentication, login lockout, and audit logging.
+- **Vulnerability Intelligence** — Integrated offline vulnerability signatures and optional NVD/CVE lookups.
+- **Change Detection** — Compared successive assessments to identify new and resolved findings.
+- **Security Alerts** — Implemented email and webhook notifications for newly identified critical findings.
+- **Automated Reporting** — Generated Word reports containing executive summaries, technical findings, risk assessments, and remediation recommendations.
+- **Security Testing** — Developed automated tests covering authentication, authorization, risk scoring, and application security controls.
+
+**Technology Stack**
+
+`Python` `Flask` `SQLAlchemy` `SQLite` `Docker` `Chart.js` `Pytest` `Nmap`
+
+[Source Code](https://github.com/sourabh7078/netsecurex) · [Risk Engine](https://github.com/sourabh7078/netsecurex/blob/main/risk_engine.py) · [Security Tests](https://github.com/sourabh7078/netsecurex/blob/main/tests/test_security_features.py) · [Report Generator](https://github.com/sourabh7078/netsecurex/blob/main/report_generator.py)
+
+---
+
+### 03. [Wazuh SOC Analyst Home Lab](https://github.com/sourabh7078/Wazuh-SOC-Analyst)
+
+**Endpoint Security · Security Monitoring · Alert Investigation**
+
+Built a virtualized security monitoring environment using Wazuh to practice centralized endpoint monitoring, security event analysis, and detection rule validation.
+
+**Project achievements**
+
+- Deployed and monitored a Wazuh manager and dashboard.
+- Enrolled Windows 11, Ubuntu, and Kali Linux endpoints.
+- Verified agent connectivity and security event collection.
+- Integrated Sysmon telemetry for enhanced endpoint visibility.
+- Validated Windows process creation auditing using Event ID 4688.
+- Worked with custom Wazuh rules and alert investigation workflows.
+- Documented an evidence inventory covering 242 screenshots across 22 capture dates.
+
+[Project Repository](https://github.com/sourabh7078/Wazuh-SOC-Analyst) · [Evidence Index](https://github.com/sourabh7078/Wazuh-SOC-Analyst/blob/main/evidence/DATE-WISE-INDEX.md)
+
+---
+
+## Certifications & Training
+
+- **Licensed Penetration Tester (LPT) Master** — EC-Council
+- **Certified Penetration Testing Professional (CPENT)** — EC-Council
+- Cyber Security Associate — Codevirus Security
+- Advanced Certification Program in Cyber Security and Ethical Hacking — Intellipaat
+
+## Professional Experience
+
+| Position | Organization | Duration |
+|---|---|---|
+| System Engineer | Precision Techserve Pvt. Ltd. — Client ITC Limited | Jul 2026 – Present |
+| Desktop Support Engineer | ICICI Lombard — Contract Assignment | Feb 2025 – Jun 2026 |
+| IT Executive | Micro Network India Pvt. Ltd. | Dec 2023 – Jan 2025 |
+
+My professional background in enterprise IT infrastructure complements my hands-on cybersecurity projects, particularly in endpoint management, identity administration, patching, and incident troubleshooting.
+
+## Current Focus
+
+- SOC L1/L2 operations and incident response
+- SIEM detection engineering and alert tuning
+- Windows security and Active Directory monitoring
+- Threat hunting and MITRE ATT&CK mapping
+- Security automation with Python and PowerShell
+- Vulnerability management and remediation tracking
+
+## Career Interests
+
+I am open to opportunities in the following roles.
+
+- SOC Analyst — L1/L2
+- Security Engineer
+- Cybersecurity Analyst
+- SIEM Analyst
+- Vulnerability Assessment Analyst
+
+**Preferred Locations** — Kolkata, Delhi NCR, Gurugram, Noida
+
+## Connect With Me
+
+- [LinkedIn — Sourabh Kumar Saw](https://www.linkedin.com/in/sourabh7070/)
+- [GitHub — sourabh7078](https://github.com/sourabh7078)
+
+---
+
+*All cybersecurity projects are developed for educational purposes, defensive security research, and authorized testing environments.*
