@@ -41,7 +41,7 @@ A 30-day practical SOC project built around Splunk Enterprise to develop securit
 
 **Project achievements**
 
-- Documented 19 practical lab days and published 38 SPL files.
+- Completed and documented 21 of 30 core lab days (70%) and published 60 `.spl` files.
 - Integrated Windows 11, Windows Server, Ubuntu, and Kali Linux log sources.
 - Configured Universal Forwarders and centralized log collection.
 - Developed SPL searches for brute-force attempts, password spraying, and distributed authentication failures.
@@ -49,6 +49,9 @@ A 30-day practical SOC project built around Splunk Enterprise to develop securit
 - Successfully validated four synthetic authentication detection scenarios.
 - Investigated encoded PowerShell execution and parent-child process relationships.
 - Documented investigation timelines, findings, and MITRE ATT&CK mappings.
+- [Day 20](https://github.com/sourabh7078/Splunk-SOC-Analyst-Lab/blob/main/Day-20/Notes/Investigation-Report.md) — Traced outbound TCP connections to PowerShell by matching Sysmon events 1 and 3 on hostname and `ProcessGuid`, accounting for PID reuse.
+- [Day 21](https://github.com/sourabh7078/Splunk-SOC-Analyst-Lab/blob/main/Day-21/Notes/Alert-Configuration.md) — Validated a scheduled Splunk alert for three or more failed Windows logons (Event ID 4625) in five minutes.
+- Investigated [four failed logons followed by a successful logon](https://github.com/sourabh7078/Splunk-SOC-Analyst-Lab/blob/main/Day-21/Notes/Incident-Report.md) and wrote a [SOC triage playbook](https://github.com/sourabh7078/Splunk-SOC-Analyst-Lab/blob/main/Day-21/Notes/SOC-Triage-Playbook.md).
 
 #### Featured Investigation — Suspicious PowerShell Execution
 
